@@ -1,6 +1,6 @@
 Welcome to the GUI-for-Arduino-Raspberry-Pi wiki!
 
-*****************THIS WIKI IS WOK IN PROGRESS********************************************
+*****************THIS WIKI IS WORK IN PROGRESS********************************************
 
 1. Connect your Arduino to your PC.
 2. Upload the code to your Arduino (will be updated)
