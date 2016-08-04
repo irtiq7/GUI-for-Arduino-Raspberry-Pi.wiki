@@ -10,4 +10,4 @@ Welcome to the GUI-for-Arduino-Raspberry-Pi wiki!
 
 update#2 - New GUI design
 
-![](http://imgur.com/x2WKAVR)
+![](http://i.imgur.com/x2WKAVR.png)
